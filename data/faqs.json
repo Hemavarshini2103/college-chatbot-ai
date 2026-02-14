@@ -1,0 +1,69 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good evening", "Namaste", "नमस्ते"],
+      "responses": ["Hello! How can I help you today?", "Hi there! What would you like to know?", "Greetings! Ask me anything about college admissions."]
+    },
+    {
+      "tag": "admission",
+      "patterns": ["How to apply?", "Admission process", "How can I get admission?", "Apply for college", "Application procedure", "प्रवेश कैसे लें?"],
+      "responses": ["You can apply online through our college website. Visit the Admissions section, fill the application form, upload required documents, and pay the application fee of ₹500."]
+    },
+    {
+      "tag": "fees",
+      "patterns": ["What is the fee structure?", "How much fees?", "Course fees", "Tuition cost", "फीस कितनी है?"],
+      "responses": ["Our fee structure: BTech - ₹1,20,000/year, MBA - ₹2,00,000/year, BBA - ₹80,000/year. Hostel fees are additional ₹60,000/year."]
+    },
+    {
+      "tag": "courses",
+      "patterns": ["What courses do you offer?", "Available programs", "Courses list", "Branches available", "कौन से कोर्स हैं?"],
+      "responses": ["We offer: BTech (CSE, IT, Mechanical, Civil, ECE), MBA, BBA, MCA, BSc (CS, Physics, Chemistry), MSc."]
+    },
+    {
+      "tag": "placement",
+      "patterns": ["Placement record", "Companies visit", "Average package", "Placement statistics", "Job opportunities"],
+      "responses": ["Our 2024 placement record: Average package ₹6.5 LPA, Highest ₹28 LPA. Top recruiters: TCS, Infosys, Wipro, Cognizant, Amazon, Microsoft, Accenture. 85% placement rate."]
+    },
+    {
+      "tag": "eligibility",
+      "patterns": ["Eligibility criteria", "Who can apply?", "Minimum marks", "Qualification required", "पात्रता क्या है?"],
+      "responses": ["BTech: 60% in 12th with PCM. MBA: Graduation with 50% + valid CAT/MAT score. BBA: 50% in 12th any stream."]
+    },
+    {
+      "tag": "hostel",
+      "patterns": ["Hostel facility", "Accommodation", "Rooms available", "Hostel fees", "हॉस्टल है क्या?"],
+      "responses": ["Yes, we have separate boys and girls hostels with 2-3 seater rooms, WiFi, mess facility, 24/7 security. Fees: ₹60,000/year including food."]
+    },
+    {
+      "tag": "scholarship",
+      "patterns": ["Scholarship available?", "Financial aid", "Fee waiver", "Discount on fees", "छात्रवृत्ति मिलेगी?"],
+      "responses": ["Yes! We offer merit scholarships (10-50% fee waiver for 90%+ marks), sports quota, SC/ST scholarships, and economically weaker section benefits."]
+    },
+    {
+      "tag": "contact",
+      "patterns": ["Contact details", "Phone number", "Email", "How to reach you", "Address", "संपर्क कैसे करें?"],
+      "responses": ["Contact us: Phone: +91-1234567890, Email: admissions@college.edu, Address: XYZ College, Campus Road, City - 123456. Office hours: 9 AM - 5 PM (Mon-Sat)"]
+    },
+    {
+      "tag": "exam",
+      "patterns": ["Entrance exam", "Test required?", "JEE needed?", "Admission test", "परीक्षा देनी होगी?"],
+      "responses": ["For BTech: JEE Main score or our internal entrance test. For MBA: CAT/MAT/CMAT. For other courses: Merit-based or internal test."]
+    },
+    {
+      "tag": "library",
+      "patterns": ["Library facility", "Books available", "Study resources", "लाइब्रेरी है?"],
+      "responses": ["We have a central library with 50,000+ books, e-journals, digital resources, reading halls with 200 seats, and 24/7 access during exams."]
+    },
+    {
+      "tag": "sports",
+      "patterns": ["Sports facilities", "Games available", "Sports quota", "खेल की सुविधा?"],
+      "responses": ["Facilities: Cricket ground, Football field, Basketball court, Indoor badminton, Table tennis, Gym. We have state/national level sports quota admissions."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you", "Thank you", "Thanks", "धन्यवाद"],
+      "responses": ["Goodbye! Feel free to reach out anytime.", "Thank you for visiting. Have a great day!", "Best of luck with your admission! Contact us if you need help."]
+    }
+  ]
+}

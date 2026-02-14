@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Admission Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h2>🎓 College Admission Assistant</h2>
+            <p>Ask me anything about admissions, courses, fees, placements!</p>
+            <div class="feature-badges">
+                <span class="badge">🎤 Voice Enabled</span>
+                <span class="badge">🌍 Multi-language</span>
+            </div>
+        </div>
+        
+        <div class="chat-box" id="chatBox">
+            <div class="message bot-message">
+                <p>Hello! How can I help you today? You can type or use voice input! 😊</p>
+            </div>
+        </div>
+        
+        <div class="chat-input">
+            <!-- Language Selector -->
+            <select id="languageSelect" onchange="changeLanguage()">
+                <option value="en">🇬🇧 English</option>
+                <option value="hi">🇮🇳 हिंदी</option>
+                <option value="es">🇪🇸 Español</option>
+                <option value="fr">🇫🇷 Français</option>
+            </select>
+            
+            <input type="text" id="userInput" placeholder="Type your question here..." autocomplete="off">
+            
+            <!-- Voice Input Button -->
+            <button id="voiceBtn" onclick="startVoiceInput()" title="Use voice input">🎤</button>
+            
+            <button onclick="sendMessage()">Send</button>
+        </div>
+        
+        <!-- Voice Recording Indicator -->
+        <div id="recordingIndicator" style="display: none;">
+            <p>🔴 Listening... Speak now!</p>
+        </div>
+    </div>
+    
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
